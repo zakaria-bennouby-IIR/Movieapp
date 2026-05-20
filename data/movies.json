@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Inception",
+    "release_date": "2010-07-16",
+    "poster_path": "/9gk7adHYeDvHkCSEqAvQNL75Qrq.jpg",
+    "overview": "A thief who steals corporate secrets through dream-sharing technology is offered a chance to regain his old life.",
+    "trailer_key": "YoHD9XEInc0",
+    "id": 1
+  },
+  {
+    "title": "The Dark Knight",
+    "release_date": "2008-07-18",
+    "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "overview": "Batman raises the stakes in his war on crime with the Joker.",
+    "trailer_key": "EXeTwQWrcwY",
+    "id": 2
+  },
+  {
+    "title": "Interstellar",
+    "release_date": "2014-11-07",
+    "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "trailer_key": "zSWdZVtXT7E",
+    "id": 3
+  },
+  {
+    "title": "My Test Movie",
+    "release_date": "2025-01-01",
+    "poster_path": "/9gk7adHYeDvHkCSEqAvQNL75Qrq.jpg",
+    "overview": "Just a test",
+    "trailer_key": "YoHD9XEInc0",
+    "id": 4
+  }
+]

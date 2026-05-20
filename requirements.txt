@@ -1,0 +1,7 @@
+# Compatible Python 3.10, 3.11, 3.12 (64 bits)
+# Python 3.13+ / 3.14 : pas de roues pydantic-core -> compilation Rust + Visual C++ requis
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+httpx==0.28.1
+python-multipart==0.0.20
